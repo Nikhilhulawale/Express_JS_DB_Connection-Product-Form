@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Success</title>
+  <%- include('cdn') %>
+</head>
+<body>
+  <div class="container mt-5 text-center">
+    <div class="alert alert-success p-4 shadow">
+      <h3>✅ Product "<%= productName %>" Registered Successfully!</h3>
+      <p><strong>Date:</strong> <%= productDate %></p>
+    </div>
+    <a href="/" class="btn btn-primary">Add Another</a>
+    <a href="/products" class="btn btn-outline-secondary ms-2">View Products</a>
+  </div>
+</body>
+</html>
